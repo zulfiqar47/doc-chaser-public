@@ -1,0 +1,18 @@
+# .gitignore (public) — this repo is visible to everyone. (SECURITY S1, S10)
+
+# Secrets: never here, under any name.
+.env
+.env.*
+secrets/
+
+# Logs and cost ledgers may contain personal data or raw figures.
+*.log
+costs.jsonl
+
+# Unedited demo recordings may show real screens or names. Only edited videos are linked.
+videos/raw/
+
+# Local tool folders
+.venv/
+__pycache__/
+.idea/
