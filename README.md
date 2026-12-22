@@ -36,21 +36,21 @@ _Design goals. Each one becomes real, with tests, at the stage shown in Build pr
 ## Build progress
 Built stage by stage from a 13-stage engineering roadmap. Each stage adds proof to this repo.
 
-| Stage | What | Status |
-|---|---|---|
+| Stage | What                                      | Status |
+|---|-------------------------------------------|---|
 | 0 | Repos, secret protection, pinned packages | In progress |
-| 1 | Settings and data shapes | Next |
-| 2 | AI client with cost ledger | |
-| 3 | Approved tool list | |
-| 4 | Agent loop | |
-| 5 | Human approval | |
-| 6 | Database | |
-| 7 | API, live deploy, staff console | |
-| 9 | Email channel | |
-| 10 | Attack testing (25+ attacks) | |
-| 11 | Automatic quality gates | |
-| 12 | Monitoring | |
-| 13 | Demo videos and final reports | |
+| 1 | Settings and data shapes                  | Next |
+| 2 | AI client with cost ledger                | |
+| 3 | Approved tool list                        | |
+| 4 | Agent loop                                | |
+| 5 | Human approval                            | |
+| 6 | Database                                  | |
+| 7 | API, live deploy, staff console           | |
+| 9 | Email channel                             | |
+| 10 | Attack testing (25+ attacks)              | |
+| 11 | Automatic quality gates                   | |
+| 12 | Monitoring                                | |
+| 13 | Demo videos and final reports..           | |
 
 ## What you'll find here as it grows
 Architecture diagrams, test and coverage reports, a cost report, a security summary
