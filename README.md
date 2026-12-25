@@ -42,7 +42,6 @@ Built stage by stage from a 13-stage engineering roadmap. Each stage adds proof 
 | 1 | Settings and data shapes | Done: 234 tests, 99% of the code covered |
 | 2 | AI client with cost ledger | Done: 103 tests, 99% of the code covered |
 | 3 | Approved tool list | Next |
-| 3 | Approved tool list | |
 | 4 | Agent loop | |
 | 5 | Human approval | |
 | 6 | Database | |
