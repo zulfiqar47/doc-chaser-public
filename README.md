@@ -43,8 +43,8 @@ Built stage by stage from a 13-stage engineering roadmap. Each stage adds proof 
 | 2 | AI client with cost ledger | Done: 103 tests, 99% of the code covered |
 | 3 | Approved tool list | Done: 236 tests, 100% of the code covered |
 | 4 | Agent loop | Done: 141 tests, 100% of the code covered |
-| 5 | Human approval | Next |
-| 6 | Database | |
+| 5 | Human approval | Done: 97 tests, 100% of the code covered |
+| 6 | Database | Next |
 | 7 | API, live deploy, staff console | |
 | 9 | Email channel | |
 | 10 | Attack testing (25+ attacks) | |
