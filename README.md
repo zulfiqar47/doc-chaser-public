@@ -44,8 +44,8 @@ Built stage by stage from a 13-stage engineering roadmap. Each stage adds proof 
 | 3 | Approved tool list | Done: 236 tests, 100% of the code covered |
 | 4 | Agent loop | Done: 141 tests, 100% of the code covered |
 | 5 | Human approval | Done: 97 tests, 100% of the code covered |
-| 6 | Database | Next |
-| 7 | API, live deploy, staff console | |
+| 6 | Database | Done: 175 tests, 100% of the new files covered |
+| 7 | API, live deploy, staff console | Next |
 | 9 | Email channel | |
 | 10 | Attack testing (25+ attacks) | |
 | 11 | Automatic quality gates | |
@@ -55,3 +55,4 @@ Built stage by stage from a 13-stage engineering roadmap. Each stage adds proof 
 ## What you'll find here as it grows
 Architecture diagrams, test and coverage reports, a cost report, a security summary
 and short demo videos. The source code is kept in a private repository.
+
